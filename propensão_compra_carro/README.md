@@ -83,6 +83,7 @@ Insight: Como o modelo inicial (max_depth=3) e o modelo otimizado (max_depth=4) 
 | **1º** | `Age` | 0.62 | 0.613888 | 61,4% |
 | **2º** | `AnnualSalary` | 0.36 | 0.323150 | 32,3% |
 | **3º** | `Gender_encoded` | -0.05 | 0.062962 | 6,3% |
+
 A ordem de importância das variáveis no XGBoost coincidiu perfeitamente com a matriz de correlação. Juntas, Age e AnnualSalary concentram mais de 93% do peso nas decisões do modelo, enquanto Gender_encoded teve impacto mínimo (6,3%), coerente com sua correlação quase nula (-0.05).
 
 🛠️ Tecnologias Utilizadas
