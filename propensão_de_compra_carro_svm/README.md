@@ -67,21 +67,6 @@ SVM Linear vs. SVM Polinomial: O SVM Polinomial superou o linear na acurácia ge
 
 Melhor modelo geral (XGBoost): Entre os três algoritmos, o XGBoost obteve o melhor desempenho (91% de acurácia) e o melhor equilíbrio entre acertos e erros. Por trabalhar com árvores de decisão em sequência (gradient boosting), ele captura combinações não lineares entre idade (Age) e salário (AnnualSalary) de forma mais flexível do que uma única fronteira linear ou polinomial, reduzindo os compradores perdidos (Falsos Negativos) de 19 para apenas 9.
 
-🚀 Como Executar o Projeto
-
-Clone este repositório:
-
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-
-
-Certifique-se de ter as bibliotecas instaladas:
-
-pip install pandas numpy matplotlib seaborn scikit-learn
-
-
-Abra o notebook MOD40_EXERCICIO.ipynb no VS Code ou Jupyter/Colab e certifique-se de que o arquivo car_data.csv está na mesma pasta.
-
-Execute as células em ordem.
 
 👩‍💻 Autora
 
